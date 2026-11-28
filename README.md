@@ -8,7 +8,7 @@ Work-o-Mat is a PWA that I built to make use of an old iPad. It’s a focus time
 
 - [Work-o-Mat on GitHub](https://github.com/app-o-mat/work-o-mat)
 - [Work-o-Mat running on GitHub Pages](https://app-o-mat.github.io/work-o-mat/)
-
+- [Work-o-Mat Announcement](https://loufranco.com/blog/introducing-work-o-mat)
 I built this with Claude Code.
 
 ## mutmut
