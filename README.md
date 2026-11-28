@@ -2,6 +2,15 @@ This is a mirror of https://loufranco.com/github
 
 Here is an overview of my open source contributions in GitHub
 
+## Work-o-Mat
+
+Work-o-Mat is a PWA that I built to make use of an old iPad. It’s a focus timer and whiteboard to run pomodoro-like sessions.
+
+- [Work-o-Mat on GitHub](https://github.com/app-o-mat/work-o-mat)
+- [Work-o-Mat running on GitHub Pages](https://app-o-mat.github.io/work-o-mat/)
+
+I built this with Claude Code.
+
 ## mutmut
 
 In September 2025, I contributed a feature to [mutmut](https://github.com/boxed/mutmut) (a python mutation tester). Mutation testers randomly change code in subtle ways to see if your tests catch the bug (thereby testing the efficacy of your tests).
